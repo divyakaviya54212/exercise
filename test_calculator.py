@@ -1,9 +1,5 @@
-a = 10
-b = 5
+def test_addition():
+    assert 10 + 5 == 15
 
-print("Addition =", a + b)
-
-if a % 2 == 0:
-    print("a is even")
-else:
-    print("a is odd")
+def test_even():
+    assert 10 % 2 == 0
